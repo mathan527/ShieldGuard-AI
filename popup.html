@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShieldGuard AI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">🛡️</div>
+      <h1>ShieldGuard AI</h1>
+      <p class="tagline">Real-Time Phishing Protection</p>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Analyzing website security...</p>
+    </div>
+
+    <!-- Results Section -->
+    <div id="results" class="results" style="display: none;">
+      <!-- Safety Score Meter -->
+      <div class="score-section">
+        <div class="score-label">Safety Score</div>
+        <div class="score-meter">
+          <svg width="200" height="120" viewBox="0 0 200 120">
+            <!-- Background arc -->
+            <path d="M 20 100 A 80 80 0 0 1 180 100" 
+                  fill="none" 
+                  stroke="#2a2a2a" 
+                  stroke-width="20" 
+                  stroke-linecap="round"/>
+            <!-- Score arc -->
+            <path id="scoreArc" 
+                  d="M 20 100 A 80 80 0 0 1 180 100" 
+                  fill="none" 
+                  stroke="#00C853" 
+                  stroke-width="20" 
+                  stroke-linecap="round"
+                  stroke-dasharray="251.2"
+                  stroke-dashoffset="251.2"/>
+          </svg>
+          <div class="score-value" id="scoreValue">--</div>
+        </div>
+        <div class="risk-badge" id="riskBadge">Analyzing...</div>
+      </div>
+
+      <!-- Website Info -->
+      <div class="info-card">
+        <div class="info-label">Current Website</div>
+        <div class="info-url" id="currentUrl">--</div>
+        <div class="info-time" id="scanTime">--</div>
+      </div>
+
+      <!-- Warnings Section -->
+      <div id="warningsSection" class="warnings-section" style="display: none;">
+        <div class="warnings-title">⚠️ Security Issues Detected</div>
+        <div id="warningsList" class="warnings-list"></div>
+      </div>
+
+      <!-- Safe Message -->
+      <div id="safeMessage" class="safe-message" style="display: none;">
+        <div class="safe-icon">✓</div>
+        <div class="safe-text">This website appears safe</div>
+        <div class="safe-subtext">No immediate threats detected</div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="actions">
+        <button id="rescanBtn" class="btn btn-secondary">
+          <span>🔄</span> Rescan
+        </button>
+        <button id="historyBtn" class="btn btn-secondary">
+          <span>📋</span> History
+        </button>
+      </div>
+    </div>
+
+    <!-- History View -->
+    <div id="historyView" class="history-view" style="display: none;">
+      <div class="history-header">
+        <button id="backBtn" class="back-btn">← Back</button>
+        <h2>Scan History</h2>
+      </div>
+      <div id="historyList" class="history-list"></div>
+      <div id="emptyHistory" class="empty-history" style="display: none;">
+        <div class="empty-icon">📋</div>
+        <p>No scan history yet</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <span class="footer-text">Protected by AI</span>
+      <span class="footer-version">v1.0</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

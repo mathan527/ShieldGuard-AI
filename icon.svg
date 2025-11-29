@@ -1,0 +1,23 @@
+<!-- ShieldGuard AI Icon Placeholder -->
+<!-- This is an SVG icon. For production, replace with a proper PNG icon -->
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shield shape -->
+  <path d="M 64 10 L 20 30 L 20 70 Q 20 100 64 118 Q 108 100 108 70 L 108 30 Z" 
+        fill="url(#grad1)" stroke="#fff" stroke-width="3"/>
+  
+  <!-- Checkmark/Shield symbol -->
+  <path d="M 45 64 L 58 77 L 83 47" 
+        fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- AI chip at bottom -->
+  <rect x="54" y="95" width="20" height="15" rx="2" fill="#fff" opacity="0.9"/>
+  <text x="64" y="105" font-family="Arial" font-size="8" font-weight="bold" fill="#667eea" text-anchor="middle">AI</text>
+</svg>

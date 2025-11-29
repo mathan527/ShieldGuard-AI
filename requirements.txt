@@ -1,0 +1,20 @@
+# ShieldGuard AI - Requirements
+# Python dependencies for ML model training
+
+# Core ML libraries
+scikit-learn>=1.0.0
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Model serialization
+joblib>=1.1.0
+
+# Optional: For advanced features
+# tensorflow>=2.8.0  # For TensorFlow Lite conversion
+# requests>=2.27.0   # For URL validation APIs
+# beautifulsoup4>=4.10.0  # For HTML parsing
+
+# Development
+jupyter>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
